@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>As doceiras · confeitaria com amor · Vila Rezende, Piracicaba</title>
+<meta name="description" content="Bolo com frase, bolo de aniversário, docinhos de festa e sonho. As doceiras, Av. Dona Lídia, 562, Vila Rezende, Piracicaba.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,800;1,400&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#F3EEE4; --vinho:#4A1426; --rosa:#FF4FA3; --rosa-claro:#FFC2DD; --sobre:#8E1F4F;
+  --t:'Shrikhand',serif; --s:'Work Sans',system-ui,sans-serif; --b:'Gaegu',cursive;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--papel);color:var(--vinho);font:400 17px/1.55 var(--s);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+/* granulação de riso por cima de tudo */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.22;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .29 0 0 0 0 .08 0 0 0 0 .15 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.rotulo{font:600 12px/1.2 var(--s);letter-spacing:.18em;text-transform:uppercase}
+.pag{font:600 12px/1 var(--s);letter-spacing:.14em;text-transform:uppercase;display:flex;justify-content:space-between;border-top:2px solid var(--vinho);padding-top:10px;margin-bottom:clamp(28px,4vw,48px)}
+/* manchete com registro deslocado: vinho por cima, fantasma rosa por baixo */
+.reg{font-family:var(--t);font-weight:400;line-height:.98;letter-spacing:-.01em;position:relative;color:var(--vinho);
+  text-shadow:.06em .045em 0 var(--rosa)}
+.reg em{font-style:normal;color:var(--rosa);text-shadow:.05em .04em 0 var(--vinho)}
+.bico{font-family:var(--b);font-weight:700;line-height:1.05}
+
+/* topo */
+.topo{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--pad);border-bottom:2px solid var(--vinho)}
+.topo nav{display:flex;gap:22px}
+.topo nav a{text-decoration:none}
+.topo nav a:hover{color:var(--sobre);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.selo-mini{display:flex;align-items:center;gap:10px}
+
+/* capa */
+.capa{padding:clamp(22px,3vw,40px) var(--pad) clamp(56px,7vw,104px);display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,4vw,64px);align-items:end;position:relative}
+.marca{grid-column:1/-1;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;border-bottom:2px solid var(--vinho);padding-bottom:clamp(14px,2vw,22px)}
+.marca h1{font-size:clamp(40px,10.4vw,168px);white-space:nowrap}
+.edicao{text-align:right;flex:none}
+.edicao b{display:block;font:400 clamp(40px,5vw,72px)/1 var(--t);color:var(--rosa);text-shadow:3px 2px 0 var(--vinho)}
+.capa-txt h2{font-size:clamp(36px,3.9vw,60px);margin-bottom:22px}
+.capa-txt p{max-width:30em;font-size:clamp(17px,1.4vw,19px);margin-bottom:28px}
+.botao{display:inline-flex;align-items:center;gap:12px;background:var(--vinho);color:var(--papel);text-decoration:none;font:600 15px/1 var(--s);letter-spacing:.06em;text-transform:uppercase;padding:18px 24px;box-shadow:6px 5px 0 var(--rosa);transition:transform .2s,box-shadow .2s}
+.botao:hover{transform:translate(-2px,-2px);box-shadow:9px 8px 0 var(--rosa)}
+.botao.claro{background:var(--rosa);color:var(--vinho);box-shadow:6px 5px 0 var(--vinho)}
+.capa-foto{position:relative}
+.quadro{position:relative}
+.quadro::before{content:"";position:absolute;inset:0;background:var(--rosa);transform:translate(14px,12px)}
+.capa-foto img{position:relative;width:100%;aspect-ratio:16/9;object-fit:cover}
+.capa-foto figcaption{position:relative;margin-top:24px;font-size:14px}
+.balao{position:absolute;left:-34px;top:-38px;width:150px;height:150px;border-radius:50%;background:var(--papel);border:2px dashed var(--vinho);display:grid;place-items:center;text-align:center;transform:rotate(-9deg);z-index:2;padding:16px}
+.balao span{font-size:24px;color:var(--vinho)}
+
+/* pág 2-3: bolo que fala */
+.fala{padding:0 var(--pad) clamp(64px,8vw,120px)}
+.fala-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:start}
+.fala h2{font-size:clamp(44px,6vw,92px);margin-bottom:24px}
+.fala p{max-width:28em;margin-bottom:34px}
+.frases{list-style:none;border-top:2px solid var(--vinho)}
+.frases li{border-bottom:1px solid var(--vinho);padding:18px 0;display:grid;grid-template-columns:56px 1fr;align-items:baseline}
+.frases li .rotulo{color:var(--sobre)}
+.frases .bico{font-size:clamp(26px,2.6vw,36px)}
+.fala-foto{position:relative;margin-top:clamp(0px,6vw,90px)}
+.fala-foto img{width:100%;aspect-ratio:1;object-fit:cover;outline:2px solid var(--vinho);outline-offset:-2px}
+.tarja{position:absolute;right:-12px;bottom:28px;background:var(--rosa);color:var(--vinho);padding:12px 18px;transform:rotate(3deg);font-size:clamp(22px,2.2vw,30px)}
+
+/* classificados */
+.class{background:var(--rosa-claro);padding:clamp(56px,7vw,104px) var(--pad);
+  background-image:radial-gradient(var(--rosa) 1.1px,transparent 1.3px);background-size:9px 9px}
+.class-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:clamp(28px,4vw,48px)}
+.class-cab h2{font-size:clamp(52px,8vw,128px)}
+.class-cab p{max-width:22em;font-size:16px;background:var(--papel);padding:14px 16px;border:2px solid var(--vinho)}
+.anuncios{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--vinho);background:var(--papel)}
+.anuncio{border-right:1px solid var(--vinho);border-bottom:1px solid var(--vinho);padding:20px;display:flex;flex-direction:column;gap:14px}
+.anuncio:nth-child(3n){border-right:0}
+.anuncio:nth-last-child(-n+3){border-bottom:0}
+.anuncio img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.anuncio.larga img{aspect-ratio:4/5}
+.anuncio .rotulo{color:var(--sobre)}
+.anuncio h3{font:400 clamp(26px,2.4vw,34px)/1.02 var(--t)}
+.anuncio p{font-size:15.5px;flex:1}
+.pedir{align-self:flex-start;font:600 13px/1 var(--s);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:2px dashed var(--vinho);padding:12px 14px;transition:background .2s,color .2s}
+.pedir:hover{background:var(--vinho);color:var(--papel);border-style:solid}
+.anuncio.sem-foto{background:var(--vinho);color:var(--papel);justify-content:space-between}
+.anuncio.sem-foto .rotulo{color:var(--rosa)}
+.anuncio.sem-foto h3{font-size:clamp(34px,3.4vw,52px);color:var(--papel);text-shadow:.05em .04em 0 var(--rosa)}
+.anuncio.sem-foto .pedir{border-color:var(--rosa);color:var(--rosa)}
+.anuncio.sem-foto .pedir:hover{background:var(--rosa);color:var(--vinho)}
+
+/* loja */
+.loja{display:grid;grid-template-columns:.9fr 1.1fr;min-height:80vh}
+.loja-foto img{width:100%;height:100%!important;object-fit:cover}
+.loja-txt{background:var(--vinho);color:var(--papel);padding:clamp(48px,6vw,96px) var(--pad);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.loja-txt .pag{border-color:var(--papel)}
+.loja-txt h2{font-size:clamp(46px,6vw,96px);color:var(--papel);text-shadow:.06em .045em 0 var(--rosa)}
+.loja-txt p{max-width:26em;font-size:18px}
+.endereco{border-top:1px solid rgba(243,238,228,.5);padding-top:22px;display:grid;gap:6px}
+.endereco b{font:400 clamp(24px,2.4vw,32px)/1.1 var(--t);color:var(--rosa)}
+
+/* recorte e mande */
+.recorte{padding:clamp(64px,8vw,120px) var(--pad)}
+.cupom{border:3px dashed var(--vinho);padding:clamp(28px,4vw,56px);position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,64px);align-items:center}
+.cupom::before{content:"corte aqui";position:absolute;top:-12px;left:28px;background:var(--papel);padding:0 10px;font:600 12px/24px var(--s);letter-spacing:.18em;text-transform:uppercase}
+.cupom h2{font-size:clamp(44px,5.6vw,88px)}
+.cupom label{display:block;margin-bottom:10px}
+.cupom textarea{width:100%;min-height:130px;resize:vertical;background:transparent;border:0;border-bottom:2px solid var(--vinho);font:700 clamp(26px,2.6vw,34px)/1.2 var(--b);color:var(--vinho);padding:8px 0;margin-bottom:22px;outline:none;
+  background-image:repeating-linear-gradient(transparent 0 40px,rgba(74,20,38,.25) 40px 41px)}
+.cupom textarea:focus{border-bottom-color:var(--rosa)}
+.cupom small{display:block;margin-top:18px;font-size:14px}
+
+.colofao{border-top:2px solid var(--vinho);margin:0 var(--pad);padding:22px 0 40px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px}
+.tinta{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px}
+
+@media (max-width:900px){
+  .capa,.fala-grid,.loja,.cupom{grid-template-columns:1fr}
+  .anuncios{grid-template-columns:1fr 1fr}
+  .anuncio:nth-child(3n){border-right:1px solid var(--vinho)}
+  .anuncio:nth-child(2n){border-right:0}
+  .anuncio:nth-last-child(-n+3){border-bottom:1px solid var(--vinho)}
+  .anuncio:nth-last-child(-n+2){border-bottom:0}
+  .loja-foto img{aspect-ratio:4/5;height:auto}
+  .class-cab{flex-direction:column;align-items:flex-start}
+  .balao{left:auto;right:-6px;top:-44px;width:118px;height:118px}
+  .balao span{font-size:19px}
+}
+@media (max-width:620px){
+  .topo nav{display:none}
+  .marca{flex-direction:column;align-items:flex-start}
+  .edicao{text-align:left;display:flex;gap:12px;align-items:baseline}
+  .edicao b{font-size:34px}
+  .capa-txt{order:2}
+  .capa-foto{margin-top:18px}
+  .marca h1{font-size:12.4vw}
+  .anuncios{grid-template-columns:1fr}
+  .anuncio{border-right:0!important;border-bottom:1px solid var(--vinho)!important}
+  .anuncio:last-child{border-bottom:0!important}
+  .tarja{right:8px}
+  .frases li{grid-template-columns:44px 1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="selo-mini">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3c-1 4-4 8-7 10M13 3c1 4 3 8 6 9" stroke="#4A1426" stroke-width="1.6" fill="none"/><circle cx="7.5" cy="17" r="5.5" fill="#FF4FA3" style="mix-blend-mode:multiply"/><circle cx="18" cy="17" r="5.5" fill="#4A1426" opacity=".85"/></svg>
+    <span class="rotulo">Confeitaria com amor</span>
+  </div>
+  <nav class="rotulo" aria-label="Seções">
+    <a href="#frase">Bolo com frase</a><a href="#classificados">Classificados</a><a href="#loja">A loja</a><a href="#pedido">Pedir</a>
+  </nav>
+</header>
+
+<main>
+<section class="capa">
+  <div class="marca">
+    <h1 class="reg">As doceiras</h1>
+    <div class="edicao"><span class="rotulo">Zine nº</span><b>01</b><span class="rotulo">Vila Rezende · Piracicaba</span></div>
+  </div>
+  <div class="capa-txt">
+    <h2 class="reg">Bolo com recado, docinho de festa e <em>sonho.</em></h2>
+    <p>Tudo feito à mão aqui na Vila Rezende. Escolha nos classificados, mande a sua frase e a gente combina o resto pelo WhatsApp.</p>
+    <a class="botao" href="https://wa.me/5519992239203?text=Oi!%20Vi%20o%20site%20de%20voc%C3%AAs%20e%20queria%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Fazer encomenda no WhatsApp</a>
+  </div>
+  <figure class="capa-foto">
+    <div class="balao"><span class="bico">5.0 e agora?</span></div>
+    <div class="quadro"><img src="img/hero.jpg" alt="Caixa com seis docinhos e um bolinho branco escrito à mão com bico de confeiteiro" width="1600" height="900"></div>
+    <figcaption class="rotulo">Capa: bolinho de frase + 6 docinhos, na caixa</figcaption>
+  </figure>
+</section>
+
+<section class="fala" id="frase">
+  <div class="pag"><span>pág. 02 — 03</span><span>Bolo que fala</span></div>
+  <div class="fala-grid">
+    <div>
+      <h2 class="reg">O bolo fala <em>por você.</em></h2>
+      <p>Você manda a frase, a gente escreve no bolo com bico de confeiteiro. Pode ser piada interna, recado de aniversário ou só aquilo que ninguém teve coragem de dizer.</p>
+      <ol class="frases">
+        <li><span class="rotulo">nº 1</span><span class="bico">“5.0 e agora? Dorflex ou Rivotril??”</span></li>
+        <li><span class="rotulo">nº 2</span><span class="bico">“Chega de tetê, agora quero papá”</span></li>
+        <li><span class="rotulo">nº 3</span><span class="bico">“Feliz aniversário”, do jeito clássico</span></li>
+        <li><span class="rotulo">nº 4</span><span class="bico">a sua frase aqui</span></li>
+      </ol>
+    </div>
+    <figure class="fala-foto">
+      <img src="img/frutas.jpg" alt="Bolinho branco com a frase Chega de tetê agora quero papá e frutinhas desenhadas com glacê" width="1200" height="1200">
+      <span class="tarja bico">frutinha por frutinha, à mão</span>
+    </figure>
+  </div>
+</section>
+
+<section class="class" id="classificados">
+  <div class="pag"><span>pág. 04 — 05</span><span>Classificados</span></div>
+  <div class="class-cab">
+    <h2 class="reg">Classificados</h2>
+    <p>Cada anúncio tem um botão que já abre o WhatsApp com o pedido escrito. Os valores a gente passa na conversa.</p>
+  </div>
+  <div class="anuncios">
+    <article class="anuncio">
+      <img src="img/lacos.jpg" alt="Bolo branco com corações e laços de fita vinho" width="900" height="1200">
+      <span class="rotulo">Aniversário</span>
+      <h3>Bolo de laços</h3>
+      <p>Cobertura branca, bico de concha na borda, coraçõezinhos e laços de fita vinho.</p>
+      <a class="pedir" href="https://wa.me/5519992239203?text=Oi!%20Vi%20no%20site%20o%20bolo%20de%20la%C3%A7os%20(branco%20com%20fita%20vinho)%20e%20queria%20encomendar." target="_blank" rel="noopener">Pedir este</a>
+    </article>
+    <article class="anuncio">
+      <img src="img/brigadeiro.jpg" alt="Bolo de chocolate coberto de brigadeiros, com morangos no recheio e laço vermelho" width="1200" height="1200">
+      <span class="rotulo">Chocolate</span>
+      <h3>Bolo coroado de brigadeiro</h3>
+      <p>Massa de chocolate com morango no recheio, coroa de brigadeiros e plaquinha de chocolate escrita.</p>
+      <a class="pedir" href="https://wa.me/5519992239203?text=Oi!%20Vi%20no%20site%20o%20bolo%20coroado%20de%20brigadeiro%20e%20queria%20encomendar." target="_blank" rel="noopener">Pedir este</a>
+    </article>
+    <article class="anuncio">
+      <img src="img/docinhos.jpg" alt="Caixa cheia de docinhos de festa em forminhas vermelhas e brancas" width="900" height="1200">
+      <span class="rotulo">Festa</span>
+      <h3>Docinhos de festa</h3>
+      <p>Brigadeiro no granulado, docinho com amendoim e branquinho com rosinha de chocolate, nas forminhas rendadas.</p>
+      <a class="pedir" href="https://wa.me/5519992239203?text=Oi!%20Vi%20no%20site%20os%20docinhos%20de%20festa%20e%20queria%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir este</a>
+    </article>
+    <article class="anuncio">
+      <img src="img/sonho.jpg" alt="Sonho recheado passado no açúcar, no potinho" width="900" height="1200">
+      <span class="rotulo">Lanchinho</span>
+      <h3>Sonho recheado</h3>
+      <p>Massa fofinha passada no açúcar, recheio generoso até a borda do potinho.</p>
+      <a class="pedir" href="https://wa.me/5519992239203?text=Oi!%20Vi%20no%20site%20o%20sonho%20recheado%20e%20queria%20pedir." target="_blank" rel="noopener">Pedir este</a>
+    </article>
+    <article class="anuncio">
+      <img src="img/hero-v.jpg" alt="Bolinho de frase com seis docinhos na caixa" width="900" height="1200">
+      <span class="rotulo">Presente</span>
+      <h3>Bolinho + 6 docinhos</h3>
+      <p>O bolinho com a sua frase e seis docinhos na mesma caixa, pronto pra entregar.</p>
+      <a class="pedir" href="https://wa.me/5519992239203?text=Oi!%20Vi%20no%20site%20a%20caixa%20com%20bolinho%20de%20frase%20e%206%20docinhos.%20Queria%20encomendar%2C%20a%20frase%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir este</a>
+    </article>
+    <article class="anuncio sem-foto">
+      <span class="rotulo">Anúncio sem foto</span>
+      <h3>Bolo de tema</h3>
+      <p>Aniversário de criança, chá, festa com tema: conta o tema e a data e a gente monta junto.</p>
+      <a class="pedir" href="https://wa.me/5519992239203?text=Oi!%20Queria%20um%20bolo%20de%20tema.%20O%20tema%20%C3%A9%3A%20" target="_blank" rel="noopener">Contar o tema</a>
+    </article>
+  </div>
+</section>
+
+<section class="loja" id="loja">
+  <div class="loja-foto"><img src="img/loja-riso.jpg" alt="Mesinha da loja perto da janela, com galhos de cerejeira na parede, impressa em rosa e vinho" width="1200" height="1600"></div>
+  <div class="loja-txt">
+    <div class="pag"><span>pág. 06</span><span>A loja</span></div>
+    <div>
+      <h2 class="reg">Passa aqui.</h2>
+      <p style="margin-top:22px">Tem mesinha perto da janela, galho de cerejeira na parede e sol entrando listrado pela grade da janela.</p>
+    </div>
+    <div class="endereco">
+      <span class="rotulo">Endereço</span>
+      <b>Av. Dona Lídia, 562</b>
+      <span>Vila Rezende, Piracicaba</span>
+      <a class="botao claro" style="margin-top:22px;justify-self:start" href="https://www.google.com/maps/search/?api=1&query=As%20doceiras%20Av.%20Dona%20L%C3%ADdia%20562%20Piracicaba" target="_blank" rel="noopener">Abrir no mapa</a>
+    </div>
+  </div>
+</section>
+
+<section class="recorte" id="pedido">
+  <div class="pag"><span>pág. 07</span><span>Contracapa</span></div>
+  <div class="cupom">
+    <div>
+      <h2 class="reg">Recorte <em>e mande.</em></h2>
+      <p style="margin-top:20px;max-width:24em">Escreve aqui a frase do seu bolo. O botão abre o WhatsApp das doceiras com ela pronta.</p>
+    </div>
+    <form id="cupom" onsubmit="return mandar(event)">
+      <label class="rotulo" for="frase-txt">Sua frase</label>
+      <textarea id="frase-txt" maxlength="120" placeholder="feliz aniversário, chefinho"></textarea>
+      <button class="botao" type="submit" style="border:0;cursor:pointer">Mandar no WhatsApp</button>
+      <small>(19) 99223-9203</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="colofao">
+  <span>As doceiras · zine nº 01 · Vila Rezende, Piracicaba</span>
+  <span>Impresso em duas tintas: <i class="tinta" style="background:#FF4FA3"></i>rosa e <i class="tinta" style="background:#4A1426"></i>vinho</span>
+</footer>
+
+<script>
+function mandar(e){
+  e.preventDefault();
+  var f=document.getElementById('frase-txt').value.trim();
+  var t='Oi! Vi o site de vocês e queria um bolo com a frase: '+(f?'"'+f+'"':'(ainda vou decidir)');
+  window.open('https://wa.me/5519992239203?text='+encodeURIComponent(t),'_blank','noopener');
+  return false;
+}
+</script>
+</body>
+</html>
